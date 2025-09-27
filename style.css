@@ -1,0 +1,57 @@
+
+/* Styling Umum yaitu ada Font, Warna background, Warna tulisan, dan ukuran background */
+body {
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle, #850026, #000000);
+    color: #ffd4dd;
+}
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background: rgba(208, 22, 66, 0.9);
+      background: linear-gradient(120deg, #000000, #550622);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Mengatur Ukuran dan penempatan foto profile */
+.profile {
+    text-align: center;
+}
+.profile img {
+    width: 150px;
+    border-radius: 50%;
+}
+.profile h1 {
+    margin: 10px 0 5px;
+}
+
+/* Mengatur untuk pada bagian section yang ada */
+.section {
+    margin-top: 20px;
+}
+.section h2 {
+    border-bottom: 2px solid #ff0044;
+      background: linear-gradient(90deg, #ca0039, #460016);
+    padding-bottom: 5px;
+}
+
+/* Mengatur ukuran dan Warna pada footer bagian bawah */
+footer { 
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: rgb(255, 34, 78);        
+      background: linear-gradient(220deg, #d2003b, #473362);
+    color: rgb(255, 192, 206);
+}
+
+/* Mengatur ukuran Logo-logo pada footer */
+footer img { 
+    width: 16px;
+    vertical-align: middle;  
+    margin-right: 5px;
+}
